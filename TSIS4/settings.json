@@ -1,0 +1,5 @@
+{
+    "snake_color": [70, 220, 100],
+    "grid_overlay": true,
+    "sound": true
+}
